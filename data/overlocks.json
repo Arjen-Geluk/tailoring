@@ -1,0 +1,1824 @@
+{
+  "bron": "Eigen onderzoek 28-12-2026: fabrikantcatalogi, winkels en Marktplaats; zie docs/bronnen.md",
+  "bijgewerkt": "2026-12-28",
+  "budget_eur": 1250,
+  "prijzen": "Indicatief, incl. btw. Prijzen die excl. btw waren opgegeven zijn omgerekend met 21%; waar de btw onduidelijk is, staat dat bij Opmerkingen.",
+  "criteria": [
+    {
+      "key": "relevantie",
+      "kolom": "Relevantie (0–100)",
+      "toelichting": "Gewogen score van 0 tot 100; geschiktheid voor denim weegt het zwaarst. De gewichten pas je aan bij Weging."
+    },
+    {
+      "key": "merk",
+      "kolom": "Merk",
+      "toelichting": "Fabrikant; bepaalt dealernetwerk en onderdelenaanbod."
+    },
+    {
+      "key": "categorie",
+      "kolom": "Categorie",
+      "toelichting": "Huishoudelijk: licht en draagbaar. Semi-professioneel: degelijker, vaak met luchtinrijging. Industrieel: gebouwd voor dagelijks gebruik, op tafel. Weegt mee als maat voor bouwkwaliteit."
+    },
+    {
+      "key": "status",
+      "kolom": "Status",
+      "toelichting": "Nieuw: garantie en dealer. Tweedehands: meer machine per euro, wel goed controleren."
+    },
+    {
+      "key": "prijs_eur",
+      "kolom": "Prijs (€)",
+      "toelichting": "Indicatief, incl. btw. Hoe de prijs tot stand kwam staat bij Opmerkingen."
+    },
+    {
+      "key": "extra_kosten_eur",
+      "kolom": "Extra kosten (€)",
+      "toelichting": "Servomotor, tafel, transport, revisie of onderdelen."
+    },
+    {
+      "key": "totaal_eur",
+      "kolom": "Totaal (€)",
+      "toelichting": "Prijs plus extra kosten."
+    },
+    {
+      "key": "binnen_budget",
+      "kolom": "Binnen budget",
+      "toelichting": "Vergelijkt het totaal met je budget. Het budget stel je in bij Weging."
+    },
+    {
+      "key": "cluster",
+      "kolom": "Cluster",
+      "toelichting": "Groep voor de grafieken: huishoudelijk, semi-professioneel, industrieel 3/4-draads of industrieel 5-draads (met veiligheidssteek)."
+    },
+    {
+      "key": "denim",
+      "kolom": "Geschikt voor denim",
+      "toelichting": "Mes- en doorsteekkracht bij zware stof. Ja: fabrikant of verkoper noemt zware stof, werkkleding of jeans. Beperkt: licht tot middelzwaar, of niet bevestigd."
+    },
+    {
+      "key": "draden",
+      "kolom": "Aantal draden",
+      "toelichting": "2: rolzoom en lichte randen. 3: rand afwerken. 4: naad stikken en afwerken, met rek. 5: overlock plus aparte kettingsteek, sterk voor geweven stof zoals denim."
+    },
+    {
+      "key": "naalden",
+      "kolom": "Aantal naalden",
+      "toelichting": "Twee naalden zijn nodig voor de 4- en 5-draads naad."
+    },
+    {
+      "key": "combinatie",
+      "kolom": "Combinatie",
+      "toelichting": "Coverstitch: zomen in rekbare stof. Veiligheidssteek (516): overlock en kettingsteek in één keer, gebruikelijk in jeans en werkkleding."
+    },
+    {
+      "key": "inrijgen",
+      "kolom": "Inrijgsysteem",
+      "toelichting": "Luchtinrijging blaast de draad door de grijpers. Kleurcodes wijzen de weg. Industriële machines rijg je met de hand in; draad wisselen gaat snel door aan te knopen."
+    },
+    {
+      "key": "differentieel",
+      "kolom": "Differentieel transport",
+      "toelichting": "Verhouding tussen voorste en achterste transporteur. Boven 1 voorkomt uitrekken of rimpelt, onder 1 rekt op tegen trekken in dunne stof."
+    },
+    {
+      "key": "steekbreedte",
+      "kolom": "Steekbreedte",
+      "toelichting": "Breder geeft meer houvast op rafelende stof zoals denim; 5 mm of meer is prettig."
+    },
+    {
+      "key": "steeklengte",
+      "kolom": "Steeklengte",
+      "toelichting": "Langer past bij dikke stof, korter bij rolzomen en fijne stof."
+    },
+    {
+      "key": "rolzoom",
+      "kolom": "Rolzoom",
+      "toelichting": "Smalle omgerolde rand voor dunne stoffen. Voor denim niet belangrijk."
+    },
+    {
+      "key": "mes_uitschakelbaar",
+      "kolom": "Mes uitschakelbaar",
+      "toelichting": "Handig om langs een vouw te naaien zonder in de stof te snijden."
+    },
+    {
+      "key": "max_steken_per_min",
+      "kolom": "Max. steken/min",
+      "toelichting": "Topsnelheid. Voor een atelier minder belangrijk dan kracht en controle bij lage snelheid."
+    },
+    {
+      "key": "aandrijving",
+      "kolom": "Aandrijving",
+      "toelichting": "Servo: stil en regelbaar. Direct drive: motor in de kop, zuinig. Koppelingsmotor: luid en slecht te doseren, vaak te vervangen door een servo."
+    },
+    {
+      "key": "tafel_nodig",
+      "kolom": "Tafel nodig",
+      "toelichting": "Industriële machines hangen in een tafel met onderstel; reken op vaste vloerruimte."
+    },
+    {
+      "key": "onderdelen_service",
+      "kolom": "Onderdelen & service",
+      "toelichting": "Onderdelen en een monteur in Nederland."
+    },
+    {
+      "key": "elektronica",
+      "kolom": "Elektronica",
+      "toelichting": "Automatische functies besparen tijd, maar zijn over 10–20 jaar lastiger te repareren."
+    },
+    {
+      "key": "marktplaats",
+      "kolom": "Marktplaats",
+      "toelichting": "Wat er rond 28 december 2026 op Marktplaats stond. Advertenties verlopen en prijzen wisselen."
+    },
+    {
+      "key": "opmerkingen",
+      "kolom": "Opmerkingen",
+      "toelichting": "Bron van de prijs en aandachtspunten."
+    },
+    {
+      "key": "eigen_score",
+      "kolom": "Score eigen werk (1–5)",
+      "toelichting": "Eigen beoordeling 1–5 voor jouw werk."
+    },
+    {
+      "key": "prioriteit",
+      "kolom": "Prioriteit",
+      "toelichting": "Eerst kopen, later of optioneel."
+    }
+  ],
+  "clusters": [
+    {
+      "key": "huishoudelijk",
+      "label": "Huishoudelijk"
+    },
+    {
+      "key": "semi-professioneel",
+      "label": "Semi-professioneel"
+    },
+    {
+      "key": "industrieel",
+      "label": "Industrieel 3/4-draads"
+    },
+    {
+      "key": "veiligheidssteek",
+      "label": "Industrieel 5-draads"
+    }
+  ],
+  "weging": [
+    {
+      "key": "denim",
+      "criterium": "Geschikt voor denim",
+      "gewicht": 4,
+      "opties": [
+        {
+          "waarde": "Ja",
+          "label": "Ja",
+          "score": 1
+        },
+        {
+          "waarde": "Beperkt",
+          "label": "Beperkt",
+          "score": 0.4
+        },
+        {
+          "waarde": "Nee",
+          "label": "Nee",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "key": "categorie",
+      "criterium": "Bouwkwaliteit / categorie",
+      "gewicht": 2,
+      "opties": [
+        {
+          "waarde": "industrieel",
+          "label": "Industrieel",
+          "score": 1
+        },
+        {
+          "waarde": "semi-professioneel",
+          "label": "Semi-professioneel",
+          "score": 0.6
+        },
+        {
+          "waarde": "huishoudelijk",
+          "label": "Huishoudelijk",
+          "score": 0.3
+        }
+      ]
+    },
+    {
+      "key": "binnen_budget",
+      "criterium": "Binnen budget",
+      "gewicht": 2,
+      "opties": [
+        {
+          "waarde": "ja",
+          "label": "Ja",
+          "score": 1
+        },
+        {
+          "waarde": "onbekend",
+          "label": "Prijs onbekend",
+          "score": 0.5
+        },
+        {
+          "waarde": "nee",
+          "label": "Nee",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "key": "inrijgen",
+      "criterium": "Gebruiksgemak inrijgen",
+      "gewicht": 1.5,
+      "opties": [
+        {
+          "waarde": "lucht",
+          "label": "Luchtinrijging",
+          "score": 1
+        },
+        {
+          "waarde": "kleurcode-hulp",
+          "label": "Kleurcodes + hulp ondergrijper",
+          "score": 0.7
+        },
+        {
+          "waarde": "kleurcode",
+          "label": "Kleurcodes",
+          "score": 0.5
+        },
+        {
+          "waarde": "handmatig",
+          "label": "Handmatig",
+          "score": 0.3
+        }
+      ]
+    },
+    {
+      "key": "onderdelen_service",
+      "criterium": "Onderdelen & service",
+      "gewicht": 1,
+      "opties": [
+        {
+          "waarde": "goed",
+          "label": "Goed of NL-dealers",
+          "score": 1
+        },
+        {
+          "waarde": "redelijk",
+          "label": "Redelijk of via handelaar",
+          "score": 0.7
+        },
+        {
+          "waarde": "beperkt",
+          "label": "Beperkt of onzeker",
+          "score": 0.4
+        }
+      ]
+    },
+    {
+      "key": "eigen_score",
+      "criterium": "Eigen score (1–5)",
+      "gewicht": 1,
+      "schaal": 5
+    }
+  ],
+  "machines": [
+    {
+      "id": "juki-mo-644d",
+      "model": "Juki MO-644D",
+      "merk": "Juki",
+      "categorie": "huishoudelijk",
+      "status": "Nieuw",
+      "prijs_eur": 599,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Huishoudelijke bouw: lichte denim en enkele randen, geen dikke kruisingen (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "kleurcode",
+      "inrijgen_toelichting": "Kleurcodes",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Verkocht door Nederlandse webwinkels; monteur zelf navragen.",
+      "differentieel": null,
+      "steekbreedte": "4 mm (rechternaald) of 6 mm (linkernaald)",
+      "steeklengte": "1–4 mm",
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": "Ja",
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Gebruikt, bieden, Son en Breugel (particulier, 24-12-2026): lang stilgestaan, servicebeurt nodig, niet getest.",
+      "opmerkingen": "Prijs Ricken.nl via Vergelijk.nl. Maten uit de catalogus van opvolger MO-644DN. Het bereik van het differentieel staat niet in de catalogus.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Juki-catalogus MO-600N",
+          "url": "https://www.juki.co.jp/household_en/vc-files/pdf/CATALOG/MO/MO-600N_series.pdf",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Vergelijk.nl",
+          "url": "https://www.vergelijk.nl/naaimachine/juki/mo-644d_lockmachine_-_juki_739043833/",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2480434911-juki-mo-644d-lockmachine-overlock",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-654de",
+      "model": "Juki MO-654DE",
+      "merk": "Juki",
+      "categorie": "huishoudelijk",
+      "status": "Nieuw",
+      "prijs_eur": 699,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Huishoudelijke bouw: lichte denim en enkele randen, geen dikke kruisingen (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "kleurcode-hulp",
+      "inrijgen_toelichting": "Kleurcodes en hulp voor de ondergrijper",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Verkocht door Nederlandse webwinkels; monteur zelf navragen.",
+      "differentieel": null,
+      "steekbreedte": "4 mm (rechternaald) of 6 mm (linkernaald)",
+      "steeklengte": "1–4 mm",
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": "Ja",
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Prijs Huissteden.nl via Vergelijk.nl, voor de huidige MO-654DEN; via Amazon Marketplace € 648. Bereik differentieel niet gevonden.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Juki-catalogus MO-600N",
+          "url": "https://www.juki.co.jp/household_en/vc-files/pdf/CATALOG/MO/MO-600N_series.pdf",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Vergelijk.nl",
+          "url": "https://www.vergelijk.nl/naaimachine/juki/saumuri_juki_mo-654den_632260545/",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "brother-1034d",
+      "model": "Brother 1034D",
+      "merk": "Brother",
+      "categorie": "huishoudelijk",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Huishoudelijke bouw: lichte denim en enkele randen, geen dikke kruisingen (eigen inschatting).",
+      "draden": "3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "kleurcode-hulp",
+      "inrijgen_toelichting": "Kleurcodes en hulpsysteem voor de ondergrijper",
+      "onderdelen_service": "beperkt",
+      "onderdelen_service_toelichting": "Amerikaans model; levering en garantie in Nederland navragen",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": "3–7 mm",
+      "steeklengte": "0,8–4 mm",
+      "rolzoom": "Ja",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 1300,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Wel de verwante 1034DX: nieuw in doos € 245, Rotterdam (particulier, 22-12-2026).",
+      "opmerkingen": "Verkocht door Brother USA ($ 319,99); geen Nederlandse winkelprijs gevonden. Let op de netspanning bij import.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Brother-specificatieblad",
+          "url": "https://www.brother-usa.com/VirData/Content/en-US/HAD/ModelBrochures/1034D_SpecSheet.pdf",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Brother USA",
+          "url": "https://www.brother-usa.com/products/1034d",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "brother-1034dx-marktplaats",
+      "model": "Brother 1034DX (Marktplaats)",
+      "merk": "Brother",
+      "categorie": "huishoudelijk",
+      "status": "Nieuw",
+      "prijs_eur": 245,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Huishoudelijke bouw: lichte denim en enkele randen, geen dikke kruisingen (eigen inschatting).",
+      "draden": null,
+      "naalden": null,
+      "combinatie": "Geen",
+      "inrijgen": null,
+      "inrijgen_toelichting": null,
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Brother-dealers; service op dit model navragen",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": null,
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Nieuw in doos € 245, Rotterdam (particulier, 22-12-2026). Ook gebruikt, bieden vanaf € 230, Nieuw-Amsterdam.",
+      "opmerkingen": "Specificaties niet opgezocht, daarom leeg. Aankoop van een particulier: vraag naar bon en garantie.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2479782721-brother-1034dx-overlockmachine-nieuw-in-doos",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "janome-9300dx",
+      "model": "Janome 9300DX",
+      "merk": "Janome",
+      "categorie": "huishoudelijk",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Huishoudelijke bouw: lichte denim en enkele randen, geen dikke kruisingen (eigen inschatting).",
+      "draden": "3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": null,
+      "inrijgen_toelichting": null,
+      "onderdelen_service": "beperkt",
+      "onderdelen_service_toelichting": "Levering in Nederland niet bevestigd",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": "1–4 mm",
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Alleen Britse winkels gevonden (£ 279–349). Bronnen spreken elkaar tegen over de snelheid (1.300 of 1.500 steken/min), daarom leeg.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "The Sewing Studio",
+          "url": "https://www.thesewingstudio.co.uk/products/janome-9300dx-overlocker",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Barnyarns",
+          "url": "https://www.barnyarns.co.uk/products/janome-9300dx",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-1000",
+      "model": "Juki MO-1000",
+      "merk": "Juki",
+      "categorie": "semi-professioneel",
+      "status": "Nieuw",
+      "prijs_eur": 1399,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Degelijker dan instap, maar geen industriële mes- en doorsteekkracht (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "lucht",
+      "inrijgen_toelichting": "Luchtinrijging grijpers, automatische naaldinrijger",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Verkocht door Nederlandse webwinkels; monteur zelf navragen.",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": "3–7 mm (rechternaald), 5–9 mm (linkernaald)",
+      "steeklengte": "1–4 mm",
+      "rolzoom": "Ja, ingebouwd (2 mm)",
+      "mes_uitschakelbaar": "Ja",
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Zie de aparte regel voor het gebruikte exemplaar in Tilburg. Ook bieden, Slagharen (particulier, 7-11-2026).",
+      "opmerkingen": "Prijs Huissteden.nl via Vergelijk.nl. Gewicht 9 kg.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Juki MO-1000",
+          "url": "https://www.juki.co.jp/household_en/products/list/lock/mo1000.html",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Vergelijk.nl",
+          "url": "https://www.vergelijk.nl/naaimachine/juki/mo-1000_613735059/",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-1000-marktplaats",
+      "model": "Juki MO-1000 (Marktplaats)",
+      "merk": "Juki",
+      "categorie": "semi-professioneel",
+      "status": "Tweedehands",
+      "prijs_eur": 800,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Degelijker dan instap, maar geen industriële mes- en doorsteekkracht (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "lucht",
+      "inrijgen_toelichting": "Luchtinrijging grijpers, automatische naaldinrijger",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Verkocht door Nederlandse webwinkels; monteur zelf navragen.",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": "3–7 mm (rechternaald), 5–9 mm (linkernaald)",
+      "steeklengte": "1–4 mm",
+      "rolzoom": "Ja, ingebouwd (2 mm)",
+      "mes_uitschakelbaar": "Ja",
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Gebruikt € 800, Tilburg (particulier, 28-11-2026), volgens verkoper nog garantie.",
+      "opmerkingen": "Vraag de aankoopbon en de einddatum van de garantie.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2471113425-juki-mo-1000-lockmachine-zit-nog-garantie-op",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Juki MO-1000",
+          "url": "https://www.juki.co.jp/household_en/products/list/lock/mo1000.html",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-2000qvp",
+      "model": "Juki MO-2000QVP",
+      "merk": "Juki",
+      "categorie": "semi-professioneel",
+      "status": "Nieuw",
+      "prijs_eur": 1529,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Degelijker dan instap, maar geen industriële mes- en doorsteekkracht (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "lucht",
+      "inrijgen_toelichting": "Luchtinrijging grijpers, automatische naaldinrijger",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Via Europese webwinkel; service in Nederland navragen",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": "Ja",
+      "max_steken_per_min": null,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Alleen een losse handleiding gevonden.",
+      "opmerkingen": "Prijs incl. btw bij webwinkel Matri; geen Nederlandse winkelprijs gevonden. Bereik differentieel en snelheid niet bevestigd.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Matri",
+          "url": "https://en.matri.eu/juki-overlocker-mo-2000qvp",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "baby-lock-victory",
+      "model": "Baby Lock Victory",
+      "merk": "Baby Lock",
+      "categorie": "semi-professioneel",
+      "status": "Nieuw",
+      "prijs_eur": 1498,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Degelijker dan instap, maar geen industriële mes- en doorsteekkracht (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "lucht",
+      "inrijgen_toelichting": "Jet-Air luchtinrijging, automatische draadtoevoer",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Verkocht door Nederlandse webwinkels; monteur zelf navragen.",
+      "differentieel": "0,75–2,0",
+      "steekbreedte": "1,5–7,5 mm",
+      "steeklengte": "0,75–4 mm",
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Type BLS3. Prijs Niessen Naaimachines via Vergelijk.nl; een zoekresultaat noemde ook € 1.398 bij Ricken.nl. Gewicht 7,5 kg.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Baby Lock BLS3",
+          "url": "https://babylock.co.jp/global/products/bls3/specification",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Vergelijk.nl",
+          "url": "https://www.vergelijk.nl/naaimachine/babylock/victory_ble_s3_lockmachine_-_babylock_742042882/",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "baby-lock-enlighten",
+      "model": "Baby Lock Enlighten",
+      "merk": "Baby Lock",
+      "categorie": "semi-professioneel",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Degelijker dan instap, maar geen industriële mes- en doorsteekkracht (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "lucht",
+      "inrijgen_toelichting": "ExtraordinAir luchtinrijging, automatische draadtoevoer",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Baby Lock wordt in Nederland verkocht; dit model navragen",
+      "differentieel": "0,75–2,0",
+      "steekbreedte": "1,5–7,5 mm",
+      "steeklengte": "0,75–4 mm",
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden; wel een Baby Lock Enspire, gebruikt, bieden vanaf € 700, Staphorst (particulier, 22-12-2026).",
+      "opmerkingen": "Type BLE3ATW-2. Geen Nederlandse prijs gevonden. Gewicht 8,8 kg.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Baby Lock BLE3ATW-2",
+          "url": "https://babylock.co.jp/global/products/ble3atw-2/specification/",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "baby-lock-ovation",
+      "model": "Baby Lock Ovation",
+      "merk": "Baby Lock",
+      "categorie": "semi-professioneel",
+      "status": "Nieuw",
+      "prijs_eur": 3498,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Degelijker dan instap, maar geen industriële mes- en doorsteekkracht (eigen inschatting).",
+      "draden": "2 t/m 8",
+      "naalden": 5,
+      "combinatie": "Coverstitch",
+      "inrijgen": "lucht",
+      "inrijgen_toelichting": "ExtraordinAir luchtinrijging",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Verkocht door Nederlandse webwinkels; monteur zelf navragen.",
+      "differentieel": "0,6–2,0",
+      "steekbreedte": "3–7,5 mm (overlock)",
+      "steeklengte": "0,75–4 mm",
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Type BLES8. Prijs Ricken.nl en Niessen via Vergelijk.nl. Maakt ook coversteek en 5-draads veiligheidssteek. Bereik differentieel uit een winkelbrochure. Gewicht 12,4 kg.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Baby Lock BLES8",
+          "url": "https://babylock.co.jp/global/products/bles8/specification",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Vergelijk.nl",
+          "url": "https://www.vergelijk.nl/naaimachine/babylock/ovation_lock-_en_coverlockmachine_-_babylock_751754942/",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "bernina-l-460",
+      "model": "Bernina L 460",
+      "merk": "Bernina",
+      "categorie": "semi-professioneel",
+      "status": "Nieuw",
+      "prijs_eur": 1129,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Degelijker dan instap, maar geen industriële mes- en doorsteekkracht (eigen inschatting).",
+      "draden": "2/3/4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "kleurcode-hulp",
+      "inrijgen_toelichting": "Kleurcodes en hulp voor de ondergrijper",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bernina-dealers in Nederland",
+      "differentieel": null,
+      "steekbreedte": "3–9 mm",
+      "steeklengte": "0,8–4 mm",
+      "rolzoom": "Ja, ingebouwd",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 1500,
+      "aandrijving": "Ingebouwde motor",
+      "tafel_nodig": "Nee",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden.",
+      "opmerkingen": "Prijs Ricken.nl via Vergelijk.nl. Dezelfde pagina toont € 899 bij Niessen Naaimachines: navragen of dat echt de L 460 is. Kniehevel voor de persvoet.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Bernina-folder L 450/L 460",
+          "url": "https://www.bernina.com/Bernina/media/products/Overlocker/Brochures/L4%20Series/Bernina_450-460_Flyer_A4_4-Seiten_EN.pdf",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Vergelijk.nl",
+          "url": "https://www.vergelijk.nl/naaimachine/bernina/l460_lockmachine_-_bernina_739046032/",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-6814s",
+      "model": "Juki MO-6814S",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1513,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper: licht tot middelzwaar. Juki maakt ook subklassen voor middel–zwaar (40H, 44H); vraag welke geleverd wordt.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": "4 mm",
+      "steeklengte": "tot 3,8 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 7000,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Nieuw € 1.250 ex btw (Merhaletex, 17-12-2026). Nieuw € 1.400 ex btw met 2 jaar garantie (TB Naaimachines, 30-10-2026).",
+      "opmerkingen": "€ 1.250 ex btw omgerekend. Specs volgens de catalogus van de verwante MO-6814AS. Tafel en onderstel navragen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2470427332-juki-mo-6814s-4-draads-overlock-machine-nieuw-5",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2459905420-industriele-lockmachine-overlock-juki-mo6814s-4draad-nieuw",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Juki-catalogus MO-6800AS/AD",
+          "url": "https://www.juki.co.jp/industrial_e/admin/pdata/filedata/585/6800asd_dd10dd22dd23.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-6814s-automaat",
+      "model": "Juki MO-6814S automaat",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1876,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper: licht tot middelzwaar.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": "4 mm",
+      "steeklengte": "tot 3,8 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 7000,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": "Automatische functies: meer elektronica",
+      "marktplaats": "Nieuw € 1.550 ex btw (Merhaletex, 21-12-2026).",
+      "opmerkingen": "De € 1.550 uit de startlijst is excl. btw en geldt voor de automaat; de gewone uitvoering is goedkoper.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2437305106-juki-mo-6814s-4-draads-automaat-overlock-machine-nieuw-4",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Juki-catalogus MO-6800AS/AD",
+          "url": "https://www.juki.co.jp/industrial_e/admin/pdata/filedata/585/6800asd_dd10dd22dd23.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-6816s-ff6-60h",
+      "model": "Juki MO-6816S (FF6-60H)",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Subklasse voor zware stoffen; de catalogus noemt denim als toepassing van deze steekmaat.",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": "0,9–1,7",
+      "steekbreedte": "5 mm",
+      "steeklengte": "tot 4,5 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 6000,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Zware 5-draads uitvoering. Prijs opvragen bij een Juki-dealer. Specs van de MO-6816AS-FF6-60H.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Juki-catalogus MO-6800AS/AD",
+          "url": "https://www.juki.co.jp/industrial_e/admin/pdata/filedata/585/6800asd_dd10dd22dd23.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-6714s-marktplaats",
+      "model": "Juki MO-6714S (Marktplaats)",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Subklasse onbekend; algemene uitvoering aangenomen.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 7000,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt, bieden, Maastricht (particulier, 3-10-2026): met tafel, staat op de tweede verdieping.",
+      "opmerkingen": "MO-6700-serie. Snelheid uit de catalogus van de MO-6700DA. Motortype en subklasse navragen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2449397645-juki-industriele-lockmachine-mo-6700-serie",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Juki-catalogus MO-6700DA",
+          "url": "https://www.juki.co.jp/industrial_e/admin/pdata/filedata/326/mo6700da.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-6914s",
+      "model": "Juki MO-6914S",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Standaarduitvoering BE6-307. De 40H- en 44H-subklassen zijn voor middel–zwaar.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": "3,2 of 4 mm",
+      "steeklengte": "tot 4 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 8000,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Productiemachine; geen Nederlandse prijs gevonden.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Juki-catalogus MO-6900S",
+          "url": "https://www.juki.co.jp/industrial_e/admin/pdata/filedata/239/mo6900s.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-6916s-ff6-40h",
+      "model": "Juki MO-6916S (FF6-40H)",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Catalogus: “For jeans”, naald nr. 21.",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": "0,9–1,7",
+      "steekbreedte": "4,8 mm",
+      "steeklengte": "tot 4,5 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 7000,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "De jeansuitvoering uit de MO-6900-serie. Prijs opvragen; tweedehands zoeken.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Juki-catalogus MO-6900S",
+          "url": "https://www.juki.co.jp/industrial_e/admin/pdata/filedata/239/mo6900s.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-e4-4-draads",
+      "model": "Jack E4 (4-draads)",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1210,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper noemt geen stofzwaarte. Vraag of het de E4S is, die voor zwaardere stof instelbaar is.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Actie: nieuw € 1.000 ex btw, 2 jaar garantie (Merhaletex, 11-12-2026). Met tafel van 60 × 60 cm € 1.100 ex btw.",
+      "opmerkingen": "De actieprijs is excl. btw; hier omgerekend. Bronnen noemen verschillende topsnelheden, daarom leeg.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2423696879-actie-nu-opgebouwd-jack-e4-4draads-lock-machine-actie-4",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2423697171-jack-4-garen-overlock-machine-60x60-tafel-1100-euro-ex-btw-4",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-e4s-4-draads",
+      "model": "Jack E4S (4-draads)",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1392,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Volgens leverancier instelbaar van lichte tot zware stof; verkoper: alle soorten stoffen. Vooraf testen op je dikste naad.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": "4 mm",
+      "steeklengte": "tot 4,6 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 5500,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Nieuw € 1.150 ex btw, 2 jaar garantie (TB Naaimachines, 31-10-2026).",
+      "opmerkingen": "€ 1.150 ex btw omgerekend. Specs volgens leverancierstabel (E4S-4-M03/333), geen fabrieksblad gevonden. Er bestaat ook een H-uitvoering voor zwaar werk.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2460230238-industriele-lockmachine-overlock-jack-e4s-4draads-nieuw",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "IIGM, tabel E4S",
+          "url": "https://www.iigm.com/products/jack-e3-4-m2-24-safety-stitch-over-lock-machine.html",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-e5-5-draads",
+      "model": "Jack E5 (5-draads)",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1452,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Verkoper: middelzware tot zwaardere stoffen, noemt jeans.",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": "1,5–4,4 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 5500,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Nieuw € 1.200 ex btw, 2 jaar garantie (TB Naaimachines, 29-9-2026).",
+      "opmerkingen": "€ 1.200 ex btw omgerekend. Specs volgens de verkoper.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2448263859-industriele-lockmachine-overlock-jack-e5-5draad-nieuw",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-c4",
+      "model": "Jack C4",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Handleiding: standaarduitvoering voor middelzware tot zware stof.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 7000,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": "Sensoren, automatische voetlift en kettingsnijder",
+      "marktplaats": "Niet gevonden; wel de nieuwere Jack C5F, C5T en C7.",
+      "opmerkingen": "Lijkt opgevolgd door C5 en C7. Geen Nederlandse prijs gevonden.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Jack C4-training (ManualsLib)",
+          "url": "https://www.manualslib.com/manual/1828466/Jack-C4.html",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-c5f-4-draads-automaat",
+      "model": "Jack C5F (4-draads, automaat)",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1694,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Stofzwaarte niet vermeld.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": "Automatische voetlift en kettingsnijder",
+      "marktplaats": "Nieuw € 1.400 ex btw, 2 jaar garantie (TB Naaimachines, 21-12-2026).",
+      "opmerkingen": "€ 1.400 ex btw omgerekend.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2479548556-industriele-lockmachine-overlock-jack-c5f-4draad-automaat",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-c7-5-draads-automaat",
+      "model": "Jack C7 (5-draads, automaat)",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1694,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Verkoper: past druk en transport aan bij dik en dun materiaal.",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": "Volautomaat met sensoren",
+      "marktplaats": "Nieuw € 1.400 ex btw, 2 jaar garantie (TB Naaimachines, 30-10-2026).",
+      "opmerkingen": "€ 1.400 ex btw omgerekend. Veel elektronica: minder gunstig voor de lange termijn.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2460011530-industriele-lockmachine-overlock-jack-c7-5draads-automaat",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-c5t-dubbel-transport",
+      "model": "Jack C5T (dubbel transport)",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 2124,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Verkoper: werkkleding, dikke stoffen en meerdere lagen.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": "Automatische voetlift en draadafsnijder",
+      "marktplaats": "Nieuw € 1.755 ex btw, 2 jaar garantie (TB Naaimachines, 7-12-2026).",
+      "opmerkingen": "€ 1.755 ex btw omgerekend. Boven- en ondertransport: lagen verschuiven minder. Type C5T-4-M04/435.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2474726762-industriele-lockmachine-overlock-jack-c5t-4draad-dubbel-tran",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "siruba-747l-4-draads",
+      "model": "Siruba 747L (4-draads)",
+      "merk": "Siruba",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1452,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper: alle soorten stoffen, subklasse niet vermeld. Vraag naar de H-uitvoering (514H) voor zware stof.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Via TB Naaimachines en Merhaletex",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": null,
+      "steeklengte": "tot 3,6 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 7500,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Nieuw € 1.200 ex btw, 2 jaar garantie (TB Naaimachines, 31-10-2026).",
+      "opmerkingen": "€ 1.200 ex btw omgerekend. Snelheid geldt voor de gewone M-uitvoering.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2460234791-industriele-lockmachine-overlock-siruba-4draads-nieuw-220v",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Siruba-catalogus 700L",
+          "url": "https://cdn.shopify.com/s/files/1/0128/7162/files/Siruba_700L_700LD_Catalogue_Temp170425-1_002.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "siruba-757l-5-draads",
+      "model": "Siruba 757L (5-draads)",
+      "merk": "Siruba",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1573,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper: alle soorten stoffen, subklasse niet vermeld. De catalogus heeft aparte uitvoeringen voor zware en extra zware stof (516H, 516X).",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Via TB Naaimachines en Merhaletex",
+      "differentieel": "0,7–2,0",
+      "steekbreedte": null,
+      "steeklengte": "tot 3,6 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Nieuw € 1.300, 2 jaar garantie (TB Naaimachines, 31-10-2026).",
+      "opmerkingen": "De advertentie vermeldt niet of € 1.300 ex btw is. Omdat de handelaar de 747L ex btw aanbiedt, is hier 21% bijgeteld: navragen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2460236660-industriele-lockmachine-overlock-siruba-5draads-nieuw",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Siruba-catalogus 700L",
+          "url": "https://cdn.shopify.com/s/files/1/0128/7162/files/Siruba_700L_700LD_Catalogue_Temp170425-1_002.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "model-747-marktplaats",
+      "model": "Model 747 (Marktplaats)",
+      "merk": "Siruba",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Subklasse onbekend.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Via handelaren met Siruba in het aanbod",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt, bieden, Gorredijk (particulier, 27-12-2026): met werktafel en motor, 220 V.",
+      "opmerkingen": "Merk staat niet in de advertentie; 747 is een Siruba-typeaanduiding. Typeplaatje laten fotograferen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2481374571-industriele-locknaaimachine-model-747-met-werktafel",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "pegasus-m952-52h",
+      "model": "Pegasus M952-52H",
+      "merk": "Pegasus",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": 1513,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper: licht tot middelzwaar.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Via Merhaletex",
+      "differentieel": "0,7–1,7",
+      "steekbreedte": "4 mm",
+      "steeklengte": "tot 3,7 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 6000,
+      "aandrijving": "Motor inbegrepen, type navragen",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Nieuw € 1.250 ex btw, compleet met tafel, onderstel en motor (Merhaletex, 25-12-2026).",
+      "opmerkingen": "€ 1.250 ex btw omgerekend. Recenter dan de M700 uit de startlijst.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2480616941-pegasus-m952-52h-professionele-overlockmachine",
+          "datum": "2026-12-28"
+        },
+        {
+          "label": "Pegasus-catalogus M900 DJ",
+          "url": "https://www.pegasus.co.jp/en/imgs/machine/series/pdf/e_M900_DJ.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "pegasus-m932-86h",
+      "model": "Pegasus M932-86H",
+      "merk": "Pegasus",
+      "categorie": "industrieel",
+      "status": "Nieuw",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Catalogus: extra zwaar, naald nr. 21.",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "beperkt",
+      "onderdelen_service_toelichting": "Dealer voor dit type navragen",
+      "differentieel": "0,6–1,3",
+      "steekbreedte": null,
+      "steeklengte": "tot 5,3 mm",
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 5500,
+      "aandrijving": "Direct drive",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Veiligheidssteekmachine voor extra zware stof. Prijs opvragen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Pegasus-catalogus M900 DJ",
+          "url": "https://www.pegasus.co.jp/en/imgs/machine/series/pdf/e_M900_DJ.pdf",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "pegasus-m700-ext",
+      "model": "Pegasus M700 / EXT",
+      "merk": "Pegasus",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Hangt af van de subklasse; niet bevestigd.",
+      "draden": null,
+      "naalden": null,
+      "combinatie": null,
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "beperkt",
+      "onderdelen_service_toelichting": "Dealer navragen",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Niet gevonden op 28-12-2026.",
+      "opmerkingen": "Geen fabrieksspecificaties van M700 of EXT gevonden, daarom grotendeels leeg.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": []
+    },
+    {
+      "id": "juki-dubbel-transport-marktplaats",
+      "model": "Juki dubbel transport (Marktplaats)",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": 1000,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Verkoper: middelzware en zware stoffen.",
+      "draden": "4",
+      "naalden": 2,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Nieuwe servomotor",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt € 1.000, onderhoudsbeurt gehad (TB Naaimachines, De Kwakel, 24-12-2026).",
+      "opmerkingen": "Btw niet vermeld: navragen (met 21% erbij € 1.210). Typenummer staat niet in de advertentie. Bezorgen € 75 ex btw.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2480442039-industriele-lockmachine-juki-dubbel-transport-4draad",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "global-dubbel-transport-marktplaats",
+      "model": "Global dubbel transport (Marktplaats)",
+      "merk": "Global",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": 1500,
+      "extra_kosten_eur": null,
+      "denim": "Ja",
+      "denim_toelichting": "Verkoper noemt denim en matrassen.",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Via TB Naaimachines",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Zo goed als nieuw € 1.500, onderhoud gehad, 220 V (TB Naaimachines, De Kwakel, 22-12-2026).",
+      "opmerkingen": "Btw niet vermeld: navragen. Typenummer en motortype ontbreken.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2479887777-industriele-lockmachine-overlock-global-dubbel-transport",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-3716-marktplaats",
+      "model": "Juki MO-3716 (Marktplaats)",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": 750,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper: licht tot middelzwaar.",
+      "draden": "3/5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": 7000,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt € 750, Amsterdam (26-11-2026); levering € 75.",
+      "opmerkingen": "Snelheid volgens de verkoper. Motortype navragen; bij koppelingsmotor een servo erbij rekenen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2470221524-juki-mo-3716-industrie-overlock-naaimachine-3-of-5-draads",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "juki-mo-2316-marktplaats",
+      "model": "Juki MO-2316 (Marktplaats)",
+      "merk": "Juki",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": null,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Stofzwaarte niet vermeld.",
+      "draden": "3/5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "goed",
+      "onderdelen_service_toelichting": "Bij meerdere Nederlandse handelaren in het aanbod",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt, prijs op aanvraag, 220 V, werkend te zien (Jack Naaimachines, Geesteren, 19-12-2026). MO-2316N in Oldenzaal: bieden vanaf € 375 (particulier).",
+      "opmerkingen": "Jack Naaimachines is een handelaar, geen Jack-dealer.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2478480747-industrie-lockmachine-juki-5-draads-2-naalds",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "jack-5-draads-marktplaats",
+      "model": "Jack 5-draads (Marktplaats)",
+      "merk": "Jack",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": 650,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Verkoper: dunne en dikke stoffen; type onbekend.",
+      "draden": "3/5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Merhaletex, TB Naaimachines",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt € 650, Maasmechelen, België (particulier, 19-12-2026): zeer goede staat, tafel op wielen, te testen.",
+      "opmerkingen": "De advertentie staat op Stein, ophalen in België. Typenummer navragen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2478761137-industriele-overlockmachine-jack-5-draads",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "brother-ma4-b581-marktplaats",
+      "model": "Brother MA4-B581 (Marktplaats)",
+      "merk": "Brother",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": 430,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Stofzwaarte niet vermeld.",
+      "draden": "5",
+      "naalden": 2,
+      "combinatie": "Veiligheidssteek (516)",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Ouder model; onderdelen navragen",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": null,
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt € 430, Oost-Souburg (particulier, 27-12-2026): goede staat, direct te gebruiken.",
+      "opmerkingen": "Type MA4-B581-065-51. Motortype navragen; bij koppelingsmotor een servo erbij rekenen.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats-advertentie",
+          "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/naaimachines-en-toebehoren/m2442414475-brother-ma4-b581-065-51-industriele-lockmachine",
+          "datum": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "brother-3-draads-marktplaats",
+      "model": "Brother 3-draads (Marktplaats)",
+      "merk": "Brother",
+      "categorie": "industrieel",
+      "status": "Tweedehands",
+      "prijs_eur": 500,
+      "extra_kosten_eur": null,
+      "denim": "Beperkt",
+      "denim_toelichting": "Stofzwaarte niet vermeld; 3-draads werkt alleen de rand af.",
+      "draden": "3",
+      "naalden": 1,
+      "combinatie": "Geen",
+      "inrijgen": "handmatig",
+      "inrijgen_toelichting": "Handmatig, langs geleiders; gebruikelijk bij industriële machines.",
+      "onderdelen_service": "redelijk",
+      "onderdelen_service_toelichting": "Via TB Naaimachines en Merhaletex",
+      "differentieel": null,
+      "steekbreedte": null,
+      "steeklengte": null,
+      "rolzoom": "Alleen met aparte uitvoering",
+      "mes_uitschakelbaar": null,
+      "max_steken_per_min": null,
+      "aandrijving": "Nieuwe motor (volgens de titel)",
+      "tafel_nodig": "Ja",
+      "elektronica": null,
+      "marktplaats": "Gebruikt € 500 met nieuwe motor (TB Naaimachines, 31-10-2026). Gebruikt € 400 (Merhaletex, 11-12-2026).",
+      "opmerkingen": "Btw niet gecontroleerd: navragen. Naaldaantal afgeleid van 3 draden.",
+      "eigen_score": null,
+      "prioriteit": null,
+      "bronnen": [
+        {
+          "label": "Marktplaats, zoekresultaat",
+          "url": "https://www.marktplaats.nl/q/brother+industriele+overlock/",
+          "datum": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
