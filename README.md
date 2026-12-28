@@ -1,4 +1,4 @@
-# Atelier-vergelijker
+# Tailoring
 
 Een statische website om industriële naaimachines en overlocks te vergelijken voor een eenpersoonsatelier. De nadruk ligt op denim en op een machine die jaren meegaat.
 
@@ -78,3 +78,4 @@ De site heeft geen build-stap. Aanzetten: *Settings → Pages → Build and depl
 - **Oordeel over een aanbieding**: de score wordt vergeleken met het clustergemiddelde, de prijs met het gemiddelde voor dezelfde status (nieuw of tweedehands). Is dat er niet, dan met alle prijzen in het cluster.
 - **Marktplaats-advertenties van particulieren** staan zonder naam in de data, alleen met plaats en datum.
 - **Lettertypen** komen van het apparaat zelf, zodat de site niets van derden laadt.
+- **Huisstijl**: het design system Navigation, zoals op de rest van het portfolio. De waarden staan in `assets/css/style.css`. Alleen de scorekleuren (groen, geel, rood) en de vier clusterkleuren zijn eigen aan deze site.

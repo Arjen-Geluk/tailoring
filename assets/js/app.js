@@ -176,7 +176,7 @@ function openDetail(id) {
           <div class="field"><label for="own-priority">Prioriteit</label><select id="own-priority">${selectOptions(PRIORITIES.map((p) => ({ value: p, label: p })), machine.prioriteit, 'Niet ingevuld')}</select></div>
         </div></section>
       <section><h3>Opbouw van de score</h3>
-        <ul class="breakdown">${parts.map((p) => `<li><span>${esc(p.label)}</span><span class="seam seam--${scoreLevel(p.partial == null ? null : p.partial * 100)}" style="--part:${(p.partial ?? 0) * 100}%"></span><span class="breakdown-value">${p.partial == null ? 'telt niet mee' : `${number(p.partial * p.weight)} van ${number(p.weight)}`}</span></li>`).join('')}</ul></section>
+        <ul class="breakdown">${parts.map((p) => `<li><span>${esc(p.label)}</span><span class="part-bar part-bar--${scoreLevel(p.partial == null ? null : p.partial * 100)}" style="--part:${(p.partial ?? 0) * 100}%"></span><span class="breakdown-value">${p.partial == null ? 'telt niet mee' : `${number(p.partial * p.weight)} van ${number(p.weight)}`}</span></li>`).join('')}</ul></section>
       <section><h3>Eigenschappen</h3>
         <dl class="properties">${state.data.criteria.filter((c) => !skip.has(c.key)).map((c) => {
           const value = display(machine, c.key);
