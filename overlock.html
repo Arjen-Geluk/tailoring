@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overlocks vergelijken</title>
+  <meta name="description" content="Vergelijk huishoudelijke en industriële overlockmachines op denim, bouwkwaliteit en prijs.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" href="data/overlocks.json" as="fetch" crossorigin>
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body data-section="overlocks">
+  <a class="skip" href="#main">Naar de inhoud</a>
+  <header class="site-head">
+    <div class="bar">
+      <a class="brand" href="index.html">Atelier-vergelijker</a>
+      <nav aria-label="Onderdelen">
+        <a href="lockstitch.html">Naaimachines</a>
+        <a href="overlock.html" aria-current="page">Overlocks</a>
+      </nav>
+    </div>
+    <div class="title"><h1>Overlocks</h1><p>Van huishoudelijk tot 5-draads industrieel, beoordeeld op zware stof en bouwkwaliteit.</p></div>
+    <div class="stitch stitch--over" aria-hidden="true"></div>
+  </header>
+  <nav class="tabs" aria-label="Onderdelen van overlocks">
+    <a href="#overzicht">Overzicht</a>
+    <a href="#grafieken">Grafieken</a>
+    <a href="#aanbieding"><span class="tab-long">Aanbieding checken</span><span class="tab-short">Aanbieding</span></a>
+    <a href="#weging">Weging</a>
+  </nav>
+  <main id="main" tabindex="-1">
+    <section id="overzicht" aria-label="Overzicht"><p class="note">Machines laden…</p></section>
+    <section id="grafieken" aria-label="Grafieken" hidden></section>
+    <section id="aanbieding" aria-label="Aanbieding checken" hidden></section>
+    <section id="weging" aria-label="Weging" hidden></section>
+    <noscript><p>Deze vergelijker werkt alleen met JavaScript.</p></noscript>
+  </main>
+  <footer class="site-foot"><p>Prijzen zijn indicatief en advertenties verlopen. <a href="https://github.com/Arjen-Geluk/tailoring">Broncode en data</a>, <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.nl">CC BY-NC-ND 4.0</a>.</p></footer>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <div id="tooltip" role="tooltip" hidden></div>
+  <div id="status" role="status"></div>
+</body>
+</html>
